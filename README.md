@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://saadops.site"><img src="https://img.shields.io/badge/Portfolio-saadops.site-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/saadwaseemcloud"><img src="https://img.shields.io/badge/LinkedIn-saads-waseem-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://linkedin.com/in/saadwaseemcloud"><img src="https://img.shields.io/badge/LinkedIn-Saad_Waseem-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:obsks23@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
